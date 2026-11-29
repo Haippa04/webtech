@@ -46,6 +46,8 @@
     max-width: 36rem;
     padding: var(--space-l);
     color: white;
+    position: relative;
+    top: 15rem;
 }
 
 .bovenkop{
@@ -84,9 +86,8 @@ h1{
 /* === main, aside with a corner decoration, footer with a repeating tile === */
 
 main{
-    width: 64rem;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
     margin: 0 auto;
     padding: var(--space-xl) var(--space-m);
     gap: var(--space-l);
@@ -94,4 +95,23 @@ main{
 
 h2{
     font-size: var(--text-xl);
+    color: var(--color-accent);
+}
+
+.praktisch{
+    border: 1px solid var(--color-muted);
+    background-image: url(../afbeeldingen/kompas.png);
+    background-repeat: no-repeat;
+    background-size: 8rem;
+    background-position: 25rem 6rem;
+    padding: var(--space-m);
+    padding-bottom: var(--space-xl);
+}
+
+.praktisch h2{
+    padding: 1rem;
+}
+
+footer{
+    
 }
